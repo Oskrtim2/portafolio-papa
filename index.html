@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oscar Fernando Timaran Muñoz — Borrador de portafolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=IM+Fell+English+SC&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+<script>try{if(localStorage.getItem("tema")==="claro")document.documentElement.dataset.tema="claro"}catch(e){}</script>
+</head>
+<body>
+
+<!-- Recortes reutilizables (arco ojival en unidades relativas) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="ojiva" clipPathUnits="objectBoundingBox">
+      <path d="M0,1 V.34 C0,.16 .22,.05 .5,0 C.78,.05 1,.16 1,.34 V1 Z"/>
+    </clipPath>
+    <clipPath id="ojiva-baja" clipPathUnits="objectBoundingBox">
+      <path d="M0,1 V.26 C0,.12 .22,.04 .5,0 C.78,.04 1,.12 1,.26 V1 Z"/>
+    </clipPath>
+    <symbol id="cuadrifolio" viewBox="-50 -50 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="3">
+        <circle r="44"/>
+        <path d="M0,-6 a17,17 0 1 1 0,-34 a17,17 0 1 1 0,34 M6,0 a17,17 0 1 1 34,0 a17,17 0 1 1 -34,0 M0,6 a17,17 0 1 1 0,34 a17,17 0 1 1 0,-34 M-6,0 a17,17 0 1 1 -34,0 a17,17 0 1 1 34,0"/>
+      </g>
+    </symbol>
+    <symbol id="trebol" viewBox="-50 -50 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="4">
+        <circle cx="0" cy="-16" r="18"/><circle cx="-16" cy="10" r="18"/><circle cx="16" cy="10" r="18"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ PORTADA: LÁMINA NOCTURNA ============ -->
+<!-- La foto del taller se vuelve plano de obra: cotas en bronce miden la maqueta. -->
+<header class="inicio">
+
+  <nav class="menu" aria-label="Secciones">
+    <a href="#galeria" aria-label="Galería"><span class="ph-word"></span></a>
+    <a href="#artista" aria-label="El artista"><span class="ph-word"></span></a>
+    <a href="#taller" aria-label="Taller"><span class="ph-word"></span></a>
+    <a href="#en-sitio" aria-label="Obra en su lugar"><span class="ph-word"></span></a>
+    <a href="#exposiciones" aria-label="Exposiciones"><span class="ph-word"></span></a>
+    <a href="#contacto" aria-label="Contacto"><span class="ph-word"></span></a>
+  </nav>
+
+  <figure class="lamina">
+    <svg viewBox="0 0 1448 1086" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Oscar Fernando trabaja de noche sobre la maqueta de un edificio con columnas">
+      <image href="img/retrato-noche.jpg" width="1448" height="1086" class="foto aparece"/>
+      <g class="cotas">
+        <!-- cota horizontal: ancho del pórtico -->
+        <path class="trazo" style="--d:1.1s" d="M662,966 V1046 M944,966 V1046"/>
+        <path class="trazo" style="--d:1.4s" d="M646,1030 H770 M836,1030 H960"/>
+        <path class="trazo marca" style="--d:2.1s" d="M652,1040 L672,1020 M934,1040 L954,1020"/>
+        <rect class="rotulo aparece" style="--d:2.3s" x="778" y="1026.5" width="50" height="7"/>
+        <!-- cota vertical: alto del pórtico -->
+        <path class="trazo" style="--d:1.6s" d="M968,598 H1012 M968,958 H1012"/>
+        <path class="trazo" style="--d:1.9s" d="M996,582 V748 M996,808 V974"/>
+        <path class="trazo marca" style="--d:2.4s" d="M986,608 L1006,588 M986,968 L1006,948"/>
+        <rect class="rotulo aparece" style="--d:2.6s" x="992.5" y="756" width="7" height="44"/>
+        <!-- registro en la punta del pincel -->
+        <g class="registro aparece" style="--d:2.9s">
+          <circle cx="742" cy="590" r="24"/>
+          <path d="M742,548 V574 M742,606 V632 M700,590 H726 M758,590 H784"/>
+        </g>
+      </g>
+    </svg>
+  </figure>
+
+  <div class="inicio-texto">
+    <h1 class="nombre"><span>Oscar Fernando</span> <span>Timaran Muñoz</span></h1>
+    <div class="ph-block">
+      <span class="ph-line" style="--w:84%"></span><span class="ph-line" style="--w:58%"></span>
+    </div>
+    <svg class="escala" viewBox="0 0 240 22" aria-hidden="true">
+      <path d="M1,4 V20 M241,4 V20" />
+      <rect x="1" y="9" width="40" height="6" class="lleno"/><rect x="41" y="9" width="40" height="6"/>
+      <rect x="81" y="9" width="40" height="6" class="lleno"/><rect x="121" y="9" width="40" height="6"/>
+      <rect x="161" y="9" width="79" height="6" class="lleno"/>
+    </svg>
+  </div>
+
+  <button class="tema" id="tema" type="button" aria-label="Cambiar a modo claro" aria-pressed="false">
+    <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+    <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1Z"/></svg>
+  </button>
+
+  <a class="bajar" href="#galeria" aria-label="Ir a la galería">
+    <svg viewBox="0 0 40 60"><path d="M4,10 L20,2 L36,10 M4,30 L20,50 L36,30" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+  </a>
+</header>
+
+<div class="friso" aria-hidden="true"></div>
+
+<!-- ============ GALERÍA: ARCADA DE LANCETAS ============ -->
+<section id="galeria" class="seccion galeria">
+  <div class="titular"><span class="ph-title"></span></div>
+
+  <div class="arcada">
+    <!-- data-vistas: fotos de la obra separadas por "|" (la primera es la portada).
+         Todas llevan el sello "Hecho a mano" (lo pone portafolio.js). -->
+    <button class="lanceta" data-titulo="Templo de Cristo Rey"
+      data-vistas="img/obras/cristo-rey-1.jpg|img/obras/cristo-rey-2.jpg" data-pos="50% 55%"></button>
+    <button class="lanceta" data-titulo="Iglesia de San Felipe Neri"
+      data-vistas="img/obras/san-felipe-1.jpg|img/obras/san-felipe-2.jpg" data-pos="50% 60%"></button>
+    <button class="lanceta" data-titulo="Cúpula de San Felipe"
+      data-vistas="img/obras/cupula-san-felipe-1.jpg|img/obras/cupula-san-felipe-2.jpg" data-pos="50% 40%"></button>
+    <button class="lanceta" data-titulo="San Juan Bautista"
+      data-vistas="img/obras/san-juan-1.jpg|img/obras/san-juan-2.jpg" data-pos="38% 50%"></button>
+    <button class="lanceta" data-titulo="Basílica de Sandoná"
+      data-vistas="img/obras/sandona-1.jpg" data-pos="50% 50%"></button>
+    <button class="lanceta" data-titulo="Santuario de Las Lajas"
+      data-vistas="img/obras/las-lajas-1.jpg" data-pos="30% 70%"></button>
+  </div>
+</section>
+
+<div class="friso" aria-hidden="true"></div>
+
+<!-- ============ EL ARTISTA: RETRATO EN ARCO OJIVAL ============ -->
+<section id="artista" class="seccion artista">
+  <figure class="retrato">
+    <div class="arco"><div class="foto" role="img" aria-label="Retrato del artista con una de sus maquetas"></div></div>
+  </figure>
+  <div class="semblanza">
+    <h2 class="semblanza-titulo">¿Quién soy?</h2>
+    <p class="semblanza-abre"><span class="capitular" aria-hidden="true">S</span><span class="sr">S</span>oy Óscar Fernando Timarán Muñoz. Nací en San Juan de Pasto, Nariño, el 12 de enero de 1976. Soy artista, maquetista y delineante de arquitectura e ingeniería, y me dedico a elaborar réplicas arquitectónicas a escala y minimaquetas de los templos, los edificios emblemáticos y los espacios patrimoniales de Pasto y de Nariño. Fue durante la pandemia cuando mi obra tomó su mayor impulso.</p>
+    <p>Desde niño me atraparon el dibujo y la pintura, y crecí repartiendo el tiempo entre el papel y el deporte. Me formé como delineante de arquitectura e ingeniería en el CESMAG, el Centro de Estudios Superiores María Goretti, y de ahí traje a mi trabajo artístico el rigor del levantamiento arquitectónico y el manejo de las escalas.</p>
+    <p>En cada pieza busco unir la precisión técnica con la sensibilidad artística: recrear las construcciones que representan a nuestra región y poner en valor la historia y el patrimonio que guarda cada edificio.</p>
+    <div class="firma" aria-hidden="true"></div>
+  </div>
+</section>
+
+<div class="friso" aria-hidden="true"></div>
+
+<!-- ============ TALLER: TRÍPTICO / RETABLO ============ -->
+<section id="taller" class="seccion taller">
+  <div class="titular"><span class="ph-title"></span></div>
+  <div class="retablo">
+    <figure class="tabla ala"><div class="arco"><div class="foto" style="background-image:url(img/iglesia-neogotica.jpg);background-position:75% 40%"></div></div><figcaption><span class="ph-line" style="--w:70%"></span></figcaption></figure>
+    <figure class="tabla centro"><div class="arco"><div class="foto" style="background-image:url(img/dibujo.jpg);background-position:50% 40%"></div></div><figcaption><span class="ph-line" style="--w:60%"></span></figcaption></figure>
+    <figure class="tabla ala"><div class="arco"><div class="foto" style="background-image:url(img/santuario.jpg);background-position:42% 40%"></div></div><figcaption><span class="ph-line" style="--w:70%"></span></figcaption></figure>
+    <!-- Predela: banda inferior del retablo -->
+    <div class="predela">
+      <figure class="tablilla"><div class="foto" role="img" aria-label="El artista coloca la aguja de una iglesia neogótica" style="background-image:url(img/taller-aguja.jpg);background-position:50% 30%"></div></figure>
+      <figure class="tablilla"><div class="foto" role="img" aria-label="El artista en su sala, rodeado de tres de sus relieves enmarcados" style="background-image:url(img/taller-obras.jpg);background-position:50% 22%"></div></figure>
+    </div>
+  </div>
+</section>
+
+<div class="friso" aria-hidden="true"></div>
+
+<!-- ============ OBRA EN SU LUGAR: BÍFORA ============ -->
+<section id="en-sitio" class="seccion en-sitio">
+  <div class="titular"><span class="ph-title"></span></div>
+  <div class="bifora">
+    <svg class="bifora-marco" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,100 V34 C0,15 22,4 50,0 C78,4 100,15 100,34 V100" />
+      <path d="M2.5,100 V34.5 C2.5,17 23.5,6.5 50,2.8 C76.5,6.5 97.5,17 97.5,34.5 V100" />
+    </svg>
+    <svg class="bifora-oculo" viewBox="0 0 100 100" aria-hidden="true"><use href="#cuadrifolio"/></svg>
+    <div class="bifora-luces">
+      <div class="luz" style="background-image:url(img/en-sitio-1.jpg)"></div>
+      <div class="luz" style="background-image:url(img/en-sitio-2.jpg);background-position:50% 20%"></div>
+    </div>
+  </div>
+  <div class="ph-block centrado">
+    <span class="ph-line" style="--w:80%"></span><span class="ph-line" style="--w:64%"></span>
+  </div>
+</section>
+
+<div class="friso" aria-hidden="true"></div>
+
+<!-- ============ EXPOSICIONES: CARTELES ============ -->
+<!-- Datos tomados de las invitaciones publicadas en su Facebook. La más reciente primero. -->
+<section id="exposiciones" class="seccion exposiciones">
+  <div class="titular"><span class="ph-title"></span></div>
+  <ol class="carteles">
+    <li><figure class="cartel">
+      <a class="cartel-hoja" href="img/expos/geba-2026.jpg" target="_blank" rel="noopener">
+        <img src="img/expos/geba-2026.jpg" width="1080" height="1286" loading="lazy" decoding="async"
+          alt="Invitación: Oscar Timarán, escultor colombiano, en la exposición Lenguajes del Color de la Galería Geba">
+      </a>
+      <figcaption>
+        <time datetime="2026-10-06">6 de octubre de 2026</time>
+        <strong>Lenguajes del Color</strong>
+        <span>2.ª edición de la Hermandad Artística Internacional · Galería Geba, Bogotá</span>
+      </figcaption>
+    </figure></li>
+    <li><figure class="cartel">
+      <a class="cartel-hoja" href="img/expos/puerres-2026.jpg" target="_blank" rel="noopener">
+        <img src="img/expos/puerres-2026.jpg" width="910" height="1400" loading="lazy" decoding="async"
+          alt="Afiche de la VI Exposición Pictórica de Puerres con Oscar Timarán como artista expositor invitado">
+      </a>
+      <figcaption>
+        <time datetime="2026-09-19">19 de septiembre de 2026</time>
+        <strong>VI Exposición Pictórica y Encuentro de Investigadores e Historiadores de la Guerra de los Mil Días y el Qhapaq Ñan</strong>
+        <span>Artista expositor invitado · Casa Orquiz, Puerres, Nariño</span>
+      </figcaption>
+    </figure></li>
+  </ol>
+</section>
+
+<!-- ============ CONTACTO: HORIZONTE DE AGUJAS ============ -->
+<footer id="contacto" class="contacto">
+  <svg class="agujas" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" id="agujas" aria-hidden="true"></svg>
+  <div class="cripta">
+    <div class="titular"><span class="ph-title"></span></div>
+    <ul class="vias">
+      <li><a class="via" href="mailto:arteoskr76@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.2"/><path d="M3.6 6.6 12 13l8.4-6.4"/></svg>
+        <span class="via-tipo">Correo</span>
+        <span class="via-dato">arteoskr76@gmail.com</span>
+      </a></li>
+      <li><a class="via" href="mailto:oscarftm@hotmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.2"/><path d="M3.6 6.6 12 13l8.4-6.4"/></svg>
+        <span class="via-tipo">Correo</span>
+        <span class="via-dato">oscarftm@hotmail.com</span>
+      </a></li>
+      <li><a class="via" href="tel:+573216178067">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a11 11 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a1.8 1.8 0 0 1-1.9 1.8A16.5 16.5 0 0 1 4.8 5.4a1.8 1.8 0 0 1 1.8-1.9Z"/></svg>
+        <span class="via-tipo">Teléfono</span>
+        <span class="via-dato">321 617 8067</span>
+      </a></li>
+      <li><a class="via" href="https://wa.me/573216178067" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 19.8 5.3 16A8.4 8.4 0 1 1 8.5 19Z"/><path d="M9.3 8.3c.2-.4.5-.5.8-.5h.5l.9 2-.6.8a5 5 0 0 0 2.6 2.6l.8-.6 2 .9v.5c0 .3-.1.6-.5.8a3 3 0 0 1-2.5 0 7 7 0 0 1-3.9-3.9 3 3 0 0 1-.1-2.6Z"/></svg>
+        <span class="via-tipo">WhatsApp</span>
+        <span class="via-dato">321 617 8067</span>
+      </a></li>
+      <li><a class="via" href="https://www.instagram.com/oscar.timaran/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.6"/><circle cx="12" cy="12" r="3.9"/><circle cx="17.1" cy="6.9" r=".6" class="punto"/></svg>
+        <span class="via-tipo">Instagram</span>
+        <span class="via-dato">@oscar.timaran</span>
+      </a></li>
+      <li><a class="via" href="https://www.facebook.com/profile.php?id=100088817756373" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M13 21v-8h2.6l.4-2.8h-3V8.6c0-.8.3-1.4 1.4-1.4H16V4.8"/></svg>
+        <span class="via-tipo">Facebook</span>
+        <span class="via-dato">Oscar Timaran</span>
+      </a></li>
+    </ul>
+    <svg class="sello" viewBox="0 0 100 100" aria-hidden="true"><use href="#cuadrifolio"/></svg>
+  </div>
+</footer>
+
+<!-- ============ VISOR: CAJA-MARCO CAOBA CON PLACA ============ -->
+<dialog class="visor" id="visor" aria-label="Obra ampliada">
+  <div class="caja">
+    <div class="fondo-martillado">
+      <img id="visor-img" src="img/obras/cristo-rey-1.jpg" alt="Obra seleccionada">
+      <span class="sello-mano" aria-hidden="true">Hecho a mano</span>
+      <span class="contador" id="visor-contador" aria-live="polite"></span>
+    </div>
+    <div class="vistas" id="visor-vistas" role="group" aria-label="Vistas de la obra"></div>
+    <div class="placa" id="visor-placa"><span></span><span></span><span></span></div>
+  </div>
+  <button class="visor-btn cerrar" aria-label="Cerrar">&times;</button>
+  <button class="visor-btn prev" aria-label="Obra anterior">&#8249;</button>
+  <button class="visor-btn next" aria-label="Obra siguiente">&#8250;</button>
+</dialog>
+
+<script src="portafolio.js"></script>
+</body>
+</html>
